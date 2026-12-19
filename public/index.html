@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Gawair Dental Care · Uttara, Dhaka (Independent Concept)</title>
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
+
+  <div class="board">
+    <div class="concept-bar" role="note">
+      <span class="concept-pill">
+        <span class="dot" aria-hidden="true"></span>
+        <span data-i18n="conceptBanner">Independent concept · No bookings</span>
+      </span>
+      <span class="concept-bilingual" lang="bn" data-i18n="conceptSecondary">ডিজাইন ডেমো · বুকিং চালু নেই</span>
+    </div>
+
+    <header class="site-header">
+      <a href="#overview" class="word" aria-label="Gawair Dental Care home" data-i18n-aria="brandAria">
+        <span class="mark" aria-hidden="true">GD</span>
+        <span data-i18n="brand">Gawair Dental Care</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation" data-i18n-aria="navAria">
+        <a href="#overview" data-i18n="navOverview">Overview</a>
+        <a href="#visit-guide" data-i18n="navVisit">Visit guide</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="menu">
+        <div class="lang-switch" role="group" aria-label="Language switch" data-i18n-aria="langGroupAria">
+          <button type="button" class="lang-btn" id="lang-en" data-lang="en" aria-pressed="true" aria-label="Switch language to English">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" id="lang-bn" data-lang="bn" aria-pressed="false" aria-label="বাংলা ভাষায় পরিবর্তন করুন" lang="bn">বাংলা</button>
+        </div>
+
+        <a href="#visit-guide" class="chip" id="header-plan-link">
+          <span data-i18n="planVisit">Plan a visit</span>
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M5 15 15 5M8 5h7v7"/>
+          </svg>
+        </a>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu" data-i18n-aria="menuOpenAria">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="drawer-backdrop" id="drawer-backdrop"></div>
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile navigation" data-i18n-aria="drawerAria">
+        <div class="drawer-head">
+          <span class="word drawer-word">
+            <span class="mark" aria-hidden="true">GD</span>
+            <span data-i18n="brand">Gawair Dental Care</span>
+          </span>
+          <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu" data-i18n-aria="menuCloseAria">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 6l12 12M18 6 6 18"/>
+            </svg>
+          </button>
+        </div>
+        <nav class="drawer-nav" aria-label="Mobile navigation links" data-i18n-aria="navAria">
+          <a href="#overview" class="drawer-link" data-i18n="navOverview">Overview</a>
+          <a href="#details" class="drawer-link" data-i18n="navHighlights">Highlights</a>
+          <a href="#visit-guide" class="drawer-link" data-i18n="navVisit">Visit guide</a>
+          <a href="#faq" class="drawer-link" data-i18n="navFaq">FAQ</a>
+          <a href="#contact" class="drawer-link" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="drawer-footer">
+          <a href="#visit-guide" class="cta drawer-cta" id="drawer-plan-link">
+            <span data-i18n="planVisit">Plan a visit</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M3 12h17m-7-7 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="hero" id="overview" aria-labelledby="hero-heading">
+        <div class="copy">
+          <div class="tag">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="heroArea">Uttara · Dhaka</span>
+          </div>
+          <h1 id="hero-heading" data-i18n-html="heroTitle">At the heart of<br><span>Gawair Bazar.</span></h1>
+          <p data-i18n="heroDesc">Save the market name, street and clinic number together before heading out.</p>
+          <div class="buttons">
+            <button type="button" class="cta" id="hero-copy-btn">
+              <span data-i18n="heroCta">Save address</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 12h17m-7-7 7 7-7 7"/>
+              </svg>
+            </button>
+            <button type="button" class="phone-btn" id="hero-phone-btn" aria-label="View masked clinic contact preview" data-i18n-aria="heroPhoneAria">
+              <span id="hero-phone-text">01712 ••••••</span>
+            </button>
+          </div>
+          <p class="inline-status" id="hero-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="shot">
+          <img id="hero-img" src="./media/editorial.jpg" width="1500" height="2250" fetchpriority="high" decoding="async" alt="Illustrative dental treatment room with dental chair and overhead lamp">
+          <a href="#visit-guide" class="ticket" id="hero-ticket" aria-label="Jump to visit guide and market address ticket" data-i18n-aria="heroTicketAria">
+            <svg class="pin" aria-hidden="true" viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 33Q3 20 3 15a13 13 0 1 1 26 0Q29 20 16 33Z"/>
+              <circle cx="16" cy="15" r="4"/>
+            </svg>
+            <div>
+              <div class="k" data-i18n="ticketEyebrow">Visit guide</div>
+              <div class="bn" lang="bn" data-i18n="ticketLabel">গাওয়াইর বাজারে ডেন্টাল কেয়ার</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <div class="bottom" role="group" aria-label="Clinic visit topics" data-i18n-aria="choiceStripAria">
+        <button type="button" class="item" data-choice="landmark" aria-pressed="true" aria-controls="detail-panel">
+          <span class="num" aria-hidden="true">01</span>
+          <span data-i18n="choice01">Landmark</span>
+        </button>
+        <button type="button" class="item" data-choice="evening" aria-pressed="false" aria-controls="detail-panel">
+          <span class="num" aria-hidden="true">02</span>
+          <span data-i18n="choice02">Evening visit</span>
+        </button>
+        <button type="button" class="item" data-choice="enquiries" aria-pressed="false" aria-controls="detail-panel">
+          <span class="num" aria-hidden="true">03</span>
+          <span data-i18n="choice03">Dental enquiries</span>
+        </button>
+      </div>
+
+      <div class="foot">
+        <span data-i18n="footConcept">Concept only · No bookings</span>
+        <span id="foot-media">Illustrative photo &nbsp; / &nbsp; 05</span>
+      </div>
+
+      <section class="section detail-section" id="details" aria-labelledby="detail-title">
+        <div class="detail-panel" id="detail-panel" aria-live="polite">
+          <div class="detail-meta">
+            <span class="k" id="detail-index">01 · LANDMARK</span>
+            <h2 id="detail-title">Hazi Didar Box Market along Shahid Latif Road</h2>
+            <p class="detail-lead" id="detail-body">The clinic is listed inside Hazi Didar Box Market at Gawair Bazar on Shahid Latif Road in Uttara, Dhaka. Keep the market name and road together when asking locally.</p>
+          </div>
+          <dl class="detail-facts" id="detail-facts">
+            <div class="fact-row">
+              <dt>Named road</dt>
+              <dd id="fact-road-val">Shahid Latif Road</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Market landmark</dt>
+              <dd id="fact-market-val">Hazi Didar Box Market · Gawair Bazar</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Before arriving</dt>
+              <dd id="fact-confirm-val">Confirm unit number and timing by phone first.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section visit-section" id="visit-guide" aria-labelledby="visit-heading">
+        <div class="section-head">
+          <span class="k" data-i18n="visitEyebrow">VISIT GUIDE &amp; ENQUIRY</span>
+          <h2 id="visit-heading" data-i18n="visitHeading">Before setting out, confirm the address and visiting hours by phone.</h2>
+        </div>
+
+        <div class="visit-grid">
+          <article class="market-ticket" aria-labelledby="ticket-heading">
+            <div class="ticket-top">
+              <div>
+                <span class="k" data-i18n="marketTicketTag">MARKET ADDRESS TICKET</span>
+                <h3 id="ticket-heading" data-i18n="marketTicketTitle">Gawair Dental Care</h3>
+              </div>
+              <span class="ticket-badge" id="ticket-area-badge" data-i18n="heroArea">Uttara · Dhaka</span>
+            </div>
+
+            <div class="ticket-address-block">
+              <p class="ticket-address-en" id="ticket-address-en">Hazi Didar Box Market, Gawair Bazar, Shahid Latif Road, Uttara, Dhaka</p>
+              <p class="ticket-address-bn" id="ticket-address-bn" lang="bn">হাজী দিদার বক্স মার্কেট, গাওয়াইর বাজার, শহীদ লতিফ রোড, উত্তরা, ঢাকা</p>
+              <p class="ticket-mask-note" id="ticket-mask-note">Public demo hides the street unit number and direct phone until clinic approval.</p>
+            </div>
+
+            <div class="locality-route" aria-label="Compact locality route" data-i18n-aria="routeAria">
+              <span class="k" data-i18n="routeLabel">Compact locality route</span>
+              <ol class="route-steps">
+                <li data-i18n="routeStep1">Shahid Latif Road</li>
+                <li class="route-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10m-4-4 4 4-4 4"/></svg>
+                </li>
+                <li data-i18n="routeStep2">Gawair Bazar</li>
+                <li class="route-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10m-4-4 4 4-4 4"/></svg>
+                </li>
+                <li data-i18n="routeStep3">Hazi Didar Box Market</li>
+              </ol>
+            </div>
+
+            <div class="hours-grid" aria-label="Visiting schedule notes" data-i18n-aria="hoursAria">
+              <div class="hours-row">
+                <span class="hours-day" data-i18n="hoursWeekLabel">Saturday – Thursday</span>
+                <span class="hours-val" data-i18n="hoursWeekVal">5:00 – 9:30 pm (listed; confirm by phone)</span>
+              </div>
+              <div class="hours-row hours-row-friday">
+                <span class="hours-day" data-i18n="hoursFriLabel">Friday</span>
+                <span class="friday-pill" data-i18n="hoursFriVal">Confirm by phone</span>
+              </div>
+              <p class="hours-footnote" data-i18n="hoursFootnote">Public listings differ on Friday availability; always verify directly by phone before visiting.</p>
+            </div>
+
+            <div class="ticket-actions">
+              <button type="button" class="cta ticket-copy-btn" id="copy-address-btn">
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="7" y="7" width="10" height="10" rx="2"/>
+                  <path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/>
+                </svg>
+                <span data-i18n="copyAddressBtn">Copy market address</span>
+              </button>
+              <button type="button" class="ghost-btn" id="toggle-address-fallback" aria-expanded="false" aria-controls="address-fallback-box" data-i18n="selectTextBtn">Select text</button>
+            </div>
+
+            <p class="inline-status" id="copy-address-status" role="status" aria-live="polite"></p>
+
+            <div class="fallback-box" id="address-fallback-box" hidden>
+              <label for="address-fallback-input" class="k" data-i18n="fallbackLabel">Selectable address text (Ctrl/Cmd + C)</label>
+              <textarea id="address-fallback-input" class="fallback-textarea" rows="3" readonly></textarea>
+            </div>
+          </article>
+
+          <aside class="enquiry-card" id="enquiry-box" aria-labelledby="enquiry-heading">
+            <span class="k" data-i18n="enquiryEyebrow">COPYABLE CONTACT ENQUIRY</span>
+            <h3 id="enquiry-heading" data-i18n="enquiryHeading">Prepare a clear enquiry message</h3>
+            <p class="enquiry-sub" data-i18n="enquirySub">Choose a topic below and copy the bilingual text to confirm details when contacting the clinic directly.</p>
+
+            <div class="topic-list" role="group" aria-label="Enquiry topic" data-i18n-aria="topicGroupAria">
+              <button type="button" class="topic-btn" data-topic="landmark" aria-pressed="true" data-i18n="topicLandmark">Market landmark &amp; floor</button>
+              <button type="button" class="topic-btn" data-topic="evening" aria-pressed="false" data-i18n="topicEvening">Evening visiting hours</button>
+              <button type="button" class="topic-btn" data-topic="friday" aria-pressed="false" data-i18n="topicFriday">Friday availability</button>
+              <button type="button" class="topic-btn" data-topic="dental" aria-pressed="false" data-i18n="topicDental">Dental enquiries</button>
+            </div>
+
+            <label for="enquiry-preview" class="k enquiry-preview-label" data-i18n="enquiryPreviewLabel">Ready-to-copy message</label>
+            <textarea id="enquiry-preview" class="enquiry-textarea" rows="4" readonly>Hello, I would like to ask Gawair Dental Care about market landmark and floor details. Which location and time should I confirm?</textarea>
+
+            <div class="enquiry-actions">
+              <button type="button" class="cta" id="copy-enquiry-btn">
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="7" y="7" width="10" height="10" rx="2"/>
+                  <path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/>
+                </svg>
+                <span data-i18n="copyEnquiryBtn">Copy enquiry</span>
+              </button>
+              <span class="enquiry-note" data-i18n="enquiryStaticNote">Static demo · No messages are sent from this page</span>
+            </div>
+            <p class="inline-status" id="copy-enquiry-status" role="status" aria-live="polite"></p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq" aria-labelledby="faq-heading">
+        <div class="section-head">
+          <span class="k" data-i18n="faqEyebrow">LOGISTICS FAQ</span>
+          <h2 id="faq-heading" data-i18n="faqHeading">Three quick checks before you go</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span data-i18n="faq1Q">Where is the clinic located in Gawair Bazar?</span>
+              <svg class="faq-chevron" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 8l5 5 5-5"/>
+              </svg>
+            </summary>
+            <div class="faq-body">
+              <p id="faq1-answer">It is listed at Hazi Didar Box Market in Gawair Bazar along Shahid Latif Road, Uttara, Dhaka. Confirm the exact clinic unit number by phone before travelling.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq2Q">What are the visiting hours and is it open on Fridays?</span>
+              <svg class="faq-chevron" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 8l5 5 5-5"/>
+              </svg>
+            </summary>
+            <div class="faq-body">
+              <p data-i18n="faq2A">Public directory listings mention 5:00 – 9:30 pm evening hours, while one listing indicates Friday closed. For Friday and any evening visit, confirm by phone first.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq3Q">Can I book an appointment through this website?</span>
+              <svg class="faq-chevron" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 8l5 5 5-5"/>
+              </svg>
+            </summary>
+            <div class="faq-body">
+              <p data-i18n="faq3A">No. This is an independent bilingual concept demo for review only. There are no online bookings, forms, or live clinic portals active here.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+        <div class="section-head">
+          <span class="k" data-i18n="contactEyebrow">CONTACT PREVIEW</span>
+          <h2 id="contact-heading" data-i18n="contactHeading">Region &amp; safe contact status</h2>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-summary">
+            <p id="contact-mode-note" data-i18n="contactPublicNote">Public preview mode: region and market locality are shown while unverified direct phone, email, and social links remain masked (publishContacts = false). No outbound calling, emailing, or booking actions are enabled.</p>
+          </div>
+
+          <dl class="contact-grid" id="contact-grid">
+            <div class="contact-row">
+              <dt data-i18n="contactRegionLabel">Region</dt>
+              <dd id="contact-region-val">Uttara · Dhaka</dd>
+            </div>
+            <div class="contact-row">
+              <dt data-i18n="contactLocalityLabel">Market locality</dt>
+              <dd id="contact-locality-val">Hazi Didar Box Market, Gawair Bazar, Shahid Latif Road</dd>
+            </div>
+            <div class="contact-row">
+              <dt id="contact-phone-label">Phone (masked preview)</dt>
+              <dd class="contact-val-wrap">
+                <span id="contact-phone-val" class="tabular-val">01712 ••••••</span>
+                <button type="button" class="copy-mini" id="copy-phone-btn" hidden data-i18n="copyBtn">Copy</button>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt id="contact-email-label">Email (masked preview)</dt>
+              <dd class="contact-val-wrap">
+                <span id="contact-email-val">••••••@••••.com</span>
+                <button type="button" class="copy-mini" id="copy-email-btn" hidden data-i18n="copyBtn">Copy</button>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt id="contact-social-label">Public profile</dt>
+              <dd class="contact-val-wrap">
+                <span id="contact-social-val" data-i18n="contactSocialMasked">Held back pending owner verification</span>
+                <button type="button" class="copy-mini" id="copy-social-btn" hidden data-i18n="copyBtn">Copy</button>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt data-i18n="contactDomainLabel">Proposed domain</dt>
+              <dd>gawairdental.com <span class="muted-tag" data-i18n="proposalTag">(proposal only)</span></dd>
+            </div>
+          </dl>
+          <p class="inline-status" id="contact-copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="section review-section" id="review-panel" aria-labelledby="review-heading" hidden>
+        <div class="review-box">
+          <div class="review-head">
+            <div>
+              <span class="k" data-i18n="reviewEyebrow">LOCALHOST REVIEW ONLY · NOT IN PUBLIC BUILD</span>
+              <h2 id="review-heading" data-i18n="reviewHeading">Client verification &amp; profile reference</h2>
+            </div>
+            <button type="button" class="ghost-btn" id="hero-source-toggle" aria-pressed="true" data-i18n="switchToEditorial">Preview editorial hero</button>
+          </div>
+
+          <div class="review-body">
+            <div class="review-notes">
+              <p id="review-warning-en" class="review-warning"></p>
+              <p id="review-warning-bn" class="review-warning" lang="bn">দুই উৎসে ফোন ও ইমেইল মেলে। ফেসবুক লিংকটি চিকিৎসকের নামে। বার্তা পাঠানোর আগে ক্লিনিকের পরিচয় মিলিয়ে নিন।</p>
+              <p class="review-rule" data-i18n="reviewHandleRule">Source attribution: Client Facebook profile photo (loaded via local review server only). Do not assign a name from a handle or infer staff roles.</p>
+              <div class="review-meta-row">
+                <span class="k" data-i18n="reviewBranchLabel">Verified listing details</span>
+                <span id="review-checked-date"></span>
+              </div>
+              <ul class="review-evidence-list" id="review-evidence-list"></ul>
+            </div>
+
+            <figure class="review-figure" id="review-figure">
+              <img id="review-ref-img" width="720" height="720" loading="lazy" decoding="async" alt="Alternate hero comparison reference">
+              <figcaption id="review-figure-caption" data-i18n="reviewCaptionEditorial">Editorial clinic illustration (Public build hero) · Ozkan Guner / Unsplash</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="credits">
+      <div class="credits-grid">
+        <div class="credit-block">
+          <span class="k" data-i18n="creditConceptTitle">Concept status</span>
+          <p data-i18n="creditConceptBody">Independent bilingual design concept for Gawair Dental Care (Uttara, Dhaka). Proposed domain: gawairdental.com. No bookings, patient data, trackers, or official affiliation.</p>
+        </div>
+        <div class="credit-block">
+          <span class="k" data-i18n="creditMediaTitle">Media attribution</span>
+          <p id="credit-media-body" data-i18n="creditMediaBody">Illustrative hero photo: Ozkan Guner / Unsplash (NUPZa4bbi_0, Unsplash License). Illustrative only — not proof of clinic facilities.</p>
+        </div>
+        <div class="credit-block">
+          <span class="k" data-i18n="creditFontTitle">Typography licences</span>
+          <p data-i18n="creditFontBody">Manrope &amp; Noto Sans Bengali variable fonts loaded locally under SIL Open Font License 1.1.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
